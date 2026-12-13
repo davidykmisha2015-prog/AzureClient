@@ -6,7 +6,7 @@
 
 **PvP, utility & visual Fabric client for Minecraft 1.21.11** — fork of [EnoughVisuals](https://github.com/Wounsee/enoughvisuals-1.21)
 
-![Version](https://img.shields.io/badge/Version-1.0.1%20BETA-38BDF8?style=flat-square)
+![Version](https://img.shields.io/badge/Version-1.0.2%20BETA-38BDF8?style=flat-square)
 ![Minecraft](https://img.shields.io/badge/Minecraft-1.21.11-62B47A?style=flat-square)
 ![Fabric](https://img.shields.io/badge/Fabric-0.18.4-DBD0B4?style=flat-square)
 ![Java](https://img.shields.io/badge/Java-21-E76F00?style=flat-square)
@@ -34,7 +34,7 @@
 
 ### Install & Build
 1. Install **Fabric Loader 0.18.4+** and **Fabric API** for **Minecraft 1.21.11**.
-2. Drop `azureclient-1.0.1 BETA.jar` into `mods/` and press **Right Shift** in-game.
+2. Drop `azureclient-1.0.2 BETA.jar` into `mods/` and press **Right Shift** in-game.
 3. Build from source (JDK 21): `./gradlew remapJar`
 
 ---
@@ -55,7 +55,7 @@
 
 ### Встановлення та збірка
 1. Встановіть **Fabric Loader 0.18.4+** та **Fabric API** для **Minecraft 1.21.11**.
-2. Закиньте `azureclient-1.0.1 BETA.jar` у папку `mods/` — меню на **Right Shift**.
+2. Закиньте `azureclient-1.0.2 BETA.jar` у папку `mods/` — меню на **Right Shift**.
 3. Збірка з коду (JDK 21): `./gradlew remapJar`
 
 ---
@@ -66,7 +66,7 @@
 
 | Metric / Показник | Value / Значення |
 | :--- | :---: |
-| **Version / Minecraft** | `1.0.1 BETA` · `MC 1.21.11` (`Fabric 0.18.4`, `Java 21`) |
+| **Version / Minecraft** | `1.0.2 BETA` · `MC 1.21.11` (`Fabric 0.18.4`, `Java 21`) |
 | **Java Files / Java-файлів** | **263** (`49,000+` lines) |
 | **Mixins / Міксинів** | **60** (`@Overwrite: 0`, `@Redirect: 0`) |
 | **GLSL Shaders / Шейдерів** | **57** |
